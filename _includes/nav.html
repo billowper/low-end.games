@@ -1,0 +1,18 @@
+{%- assign games = site.games | sort: "order" -%}
+<nav>
+  <div class="wrap">
+    <a class="wordmark" href="{{ '/' | relative_url }}"><span class="label">Low End</span><span class="title">Games</span></a>
+    <ul>
+      {%- if page.url == "/" %}
+      <li><a href="#games">Games</a></li>
+      <li><a href="#about">About</a></li>
+      {%- else %}
+      <li><a href="{{ '/#games' | relative_url }}">Games</a></li>
+      {%- for g in games %}
+      <li><a href="{{ g.url | relative_url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+      {%- endfor %}
+      {%- endif %}
+      <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
+    </ul>
+  </div>
+</nav>

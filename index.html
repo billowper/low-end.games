@@ -1,41 +1,15 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Low End Games</title>
-<meta name="description" content="Low End Games is an independent games studio. Makers of Sailytown and Sailyboat.">
-<meta property="og:title" content="Low End Games">
-<meta property="og:description" content="An independent games studio. Makers of Sailytown and Sailyboat.">
-<meta property="og:image" content="/assets/img/og.jpg">
-<meta name="theme-color" content="#030d2e">
-<link rel="icon" href="/assets/img/icon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
-</head>
-<body>
-
-<nav>
-  <div class="wrap">
-    <a class="wordmark" href="#top"><span class="label">Low End</span><span class="title">Games</span></a>
-    <ul>
-      <li><a href="#games">Games</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
+---
+layout: default
+---
+{%- assign studio = site.data.studio -%}
+{%- assign games = site.games | sort: "order" -%}
 <header class="hero" id="top">
   <span class="rec">PLAY</span>
   <div class="hero-inner">
     <div class="label">Low End</div>
     <hr class="rule">
     <h1 class="title">Games</h1>
-    <p class="tag guess">[Studio tagline]</p>
+    <p class="tag">{% include text.html value=studio.tagline %}</p>
     <div class="cta">
       <a class="btn" href="#games">See the games</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
@@ -53,44 +27,39 @@
         <h2 class="title">Games</h2>
       </div>
       <div class="games">
-        <a class="game" href="/sailytown/">
-          <div class="art">Key art 16:9</div>
+        {%- for g in games %}
+        <a class="game" href="{{ g.url | relative_url }}">
+          <div class="art">
+            {%- if g.key_art %}<img src="{{ g.key_art | relative_url }}" alt="{{ g.title }} key art">{% else %}Key art 16:9{% endif -%}
+          </div>
           <div class="body">
-            <div class="label">Tape 01</div>
-            <h3 class="title">Sailytown</h3>
+            <div class="label">Tape {{ forloop.index | prepend: "0" | slice: -2, 2 }}</div>
+            <h3 class="title">{{ g.title }}</h3>
             <hr class="rule">
-            <p class="guess">[One-line pitch for Sailytown]</p>
-            <div class="meta"><span class="tag-chip guess">[Platform · Date]</span><span class="more">Presskit →</span></div>
+            <p>{% include text.html value=g.pitch %}</p>
+            <div class="meta"><span class="tag-chip">{% include text.html value=g.card_meta %}</span><span class="more">Presskit →</span></div>
           </div>
         </a>
-        <a class="game" href="/sailyboat/">
-          <div class="art">Key art 16:9</div>
-          <div class="body">
-            <div class="label">Tape 02</div>
-            <h3 class="title">Sailyboat</h3>
-            <hr class="rule">
-            <p class="guess">[One-line pitch for Sailyboat]</p>
-            <div class="meta"><span class="tag-chip guess">[Platform · Date]</span><span class="more">Presskit →</span></div>
-          </div>
-        </a>
+        {%- endfor %}
       </div>
     </div>
   </section>
 
   <section class="about" id="about">
     <div class="wrap">
-      <img class="logo" src="/assets/img/logo-640.jpg" alt="Low End Games logo" width="640" height="640">
+      <img class="logo" src="{{ '/assets/img/logo-640.jpg' | relative_url }}" alt="Low End Games logo" width="640" height="640">
       <div>
         <div class="label">About the studio</div>
         <hr class="rule">
         <h2 class="title" style="font-size:clamp(2.4rem,6vw,4rem);margin-bottom:28px">Low End</h2>
-        <p class="guess">[About the studio paragraph]</p>
-        <p class="muted guess">[Optional second paragraph]</p>
+        {%- for para in studio.about %}
+        <p{% if forloop.index > 1 %} class="muted"{% endif %}>{% include text.html value=para %}</p>
+        {%- endfor %}
         <ul class="facts">
-          <li><span class="label">Based in</span><span class="guess">[City, Country]</span></li>
-          <li><span class="label">Founded</span><span class="guess">[Year]</span></li>
-          <li><span class="label">Games</span>Sailytown, Sailyboat</li>
-          <li><span class="label">Presskits</span><a href="/sailytown/">Sailytown</a> · <a href="/sailyboat/">Sailyboat</a></li>
+          <li><span class="label">Based in</span>{% include text.html value=studio.based_in %}</li>
+          <li><span class="label">Founded</span>{% include text.html value=studio.founded %}</li>
+          <li><span class="label">Games</span>{% for g in games %}{{ g.title }}{% unless forloop.last %}, {% endunless %}{% endfor %}</li>
+          <li><span class="label">Presskits</span>{% for g in games %}<a href="{{ g.url | relative_url }}">{{ g.title }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</li>
         </ul>
       </div>
     </div>
@@ -101,27 +70,19 @@
       <div class="label">Contact</div>
       <hr class="rule">
       <h2 class="title">Say hello</h2>
-      <p><span class="guess">[Contact intro line]</span></p>
-      <a class="email guess" href="mailto:hello@low-end.games">[contact email]</a>
-      <ul class="socials guess">
-        <li><a href="#">Bluesky</a></li>
-        <li><a href="#">Steam</a></li>
-        <li><a href="#">itch.io</a></li>
-        <li><a href="#">YouTube</a></li>
+      <p>{% include text.html value=studio.contact_intro %}</p>
+      {%- assign efirst = studio.email | slice: 0 %}
+      <a class="email{% if efirst == '[' %} guess{% endif %}" href="mailto:{% if efirst == '[' %}hello@low-end.games{% else %}{{ studio.email }}{% endif %}">{{ studio.email }}</a>
+      <ul class="socials">
+        {%- for s in studio.socials %}
+        <li><a {% if s.url == "" or s.url == nil %}class="guess" href="#"{% else %}href="{{ s.url }}"{% endif %}>{{ s.name }}</a></li>
+        {%- endfor %}
       </ul>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span class="label">© <span id="yr">2026</span> Low End Games</span>
-    <span class="label">Be kind, rewind</span>
-  </div>
-</footer>
-
 <script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
   // VHS-style counter in the hero corner
   const tc = document.getElementById('tc'), t0 = Date.now();
   const pad = n => String(n).padStart(2, '0');
@@ -130,5 +91,3 @@
     tc.textContent = `SP ${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}`;
   }, 1000);
 </script>
-</body>
-</html>

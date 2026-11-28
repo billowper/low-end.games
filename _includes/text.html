@@ -1,0 +1,8 @@
+{%- comment -%}
+  Prints include.value. If it starts with "[" it's treated as placeholder copy and
+  wrapped in class="guess" (dashed coral outline). Once real text is in, the outline goes away.
+{%- endcomment -%}
+{%- assign v = include.value | default: "" -%}
+{%- assign first = v | strip | slice: 0 -%}
+{%- if first == "[" -%}<span class="guess">{{ v | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+{%- else -%}{{ v | markdownify | remove: "<p>" | remove: "</p>" | strip }}{%- endif -%}
