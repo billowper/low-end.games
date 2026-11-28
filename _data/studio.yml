@@ -1,26 +1,29 @@
 # Studio details used on the landing page and in every presskit.
 # Anything that starts with "[" is treated as a placeholder and shown with a dashed outline.
 
-tagline: "[Studio tagline]"
+tagline: "low-end games for high-end people"
 
 about:
-  - "[About the studio paragraph]"
-  - "[Optional second paragraph]"
+  - "living the low-end dream"
 
-based_in: "[City, Country]"
-founded: "[Year]"
+based_in: "UK"
+founded: "2026"
 
-contact_intro: "[Contact intro line]"
-email: "[contact email]"        # e.g. hello@low-end.games
-press_email: "[press email]"    # e.g. press@low-end.games
+contact_intro: "if you like?"
+email: "hello@low-end.games"        # e.g. hello@low-end.games
+press_email: "press@low-end.games"    # e.g. press@low-end.games
 
 # Leave url empty to show the link as a placeholder.
 socials:
   - name: Bluesky
-    url: ""
+    url: "https://bsky.app/profile/low-end-games.bsky.social"
+  - name: X
+    url: "https://x.com/LowEnd_Games"
+  - name: Instagram
+    url: "https://www.instagram.com/lowend.games/"
   - name: Steam
-    url: ""
-  - name: itch.io
-    url: ""
-  - name: YouTube
-    url: ""
+    url: "https://store.steampowered.com/curator/35001147"
+  # - name: itch.io
+  #   url: ""
+  # - name: YouTube
+  #   url: ""
