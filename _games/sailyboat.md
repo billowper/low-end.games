@@ -40,7 +40,12 @@ features:
 history: "[How the game came about]"
 
 # Paths to images, e.g. /assets/img/sailyboat/shot-1.jpg. Empty shows 4 placeholders.
-screenshots: []
+screenshots: [
+  "/assets/img/sailyboat/screenshot_001.png",
+  "/assets/img/sailyboat/screenshot_002.png",
+  "/assets/img/sailyboat/screenshot_003.png",
+  "/assets/img/sailyboat/screenshot_004.png"
+]
 
 downloads:
   - label: "Logo & key art (zip)"

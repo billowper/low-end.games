@@ -5,55 +5,59 @@
 
 title: Sailytown
 order: 1                       # position on the landing page and in the nav
-genre: "[Genre]"
-pitch: "[One-line pitch for Sailytown]"
-card_meta: "[Platform · Date]"   # small tag on the landing page card
+genre: "sandbox builder"
+pitch: "Cozy sandbox islandbuilder"
+card_meta: "Steam · 2027"   # small tag on the landing page card
 description: "Sailytown by Low End Games. Press kit, factsheet, screenshots and contact."
 
-key_art:                         # e.g. /assets/img/sailytown/key-art.jpg
+key_art: "/assets/img/sailytown/key-art.jpg"                        # e.g. /assets/img/sailytown/key-art.jpg
 trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
 
 store_button:
-  label: "[Store button]"        # e.g. Wishlist on Steam
-  url:                           # store URL
+  label: "Steam"        # e.g. Wishlist on Steam
+  url:  "https://store.steampowered.com/app/5706950/Sailytown"                          # store URL
 
 factsheet:
   - label: Based in
-    value: "[City, Country]"
+    value: "England"
   - label: Release date
-    value: "[Date or TBA]"
+    value: "2027"
   - label: Platforms
-    value: "[Platforms]"
+    value: "Steam/PC"
   - label: Price
-    value: "[Price or TBA]"
+    value: "TBA"
 
 features:
-  - title: "[Feature]"
-    text: "[Short explanation]"
-  - title: "[Feature]"
-    text: "[Short explanation]"
-  - title: "[Feature]"
-    text: "[Short explanation]"
-  - title: "[Feature]"
-    text: "[Short explanation]"
+  - title: "Sandbox Building"
+    text: "Create and customize your own island with a variety of tools and resources."
+  - title: "Cozy British Vibes"
+    text: "Cozy British coastal vibes, little boats, dogs, and charming seaside scenery."
+  - title: "Weather and Seasons"
+    text: "Experience dynamic weather and seasonal changes that affect your island's environment."
+  - title: "Send a Postcard"
+    text: "Share your creations with friends by sending them an image file they can drop into their game."
 
-history: "[How the game came about]"
+history: "Started as spin-off of Sailyboat, our point & clicking coastal adventure game."
 
 # Paths to images, e.g. /assets/img/sailytown/shot-1.jpg. Empty shows 4 placeholders.
-screenshots: []
-
+screenshots: [
+  "/assets/img/sailytown/screenshot_001.png",
+  "/assets/img/sailytown/screenshot_002.png",
+  "/assets/img/sailytown/screenshot_003.png",
+  "/assets/img/sailytown/screenshot_004.png"
+]
 downloads:
   - label: "Logo & key art (zip)"
-    url:                         # e.g. /assets/press/sailytown-logo.zip
+    url: "/assets/press/sailytown-logo.zip"                         # e.g. /assets/press/sailytown-logo.zip
   - label: "All screenshots (zip)"
-    url:
+    url: "/assets/press/sailytown-screenshots.zip"
 
 links:
   - label: Steam
-    url:
+    url: "https://store.steampowered.com/app/5706950/Sailytown"
     text: "[Steam store URL]"
   - label: itch.io
-    url:
+    url: "https://lowendgames.itch.io/sailytown"
     text: "[itch.io URL]"
   - label: Trailer
     url:
