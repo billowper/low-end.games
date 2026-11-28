@@ -41,13 +41,31 @@ bundle exec jekyll serve
 
 and open http://localhost:4000. It rebuilds as you save (restart it after changing `_config.yml`).
 
-## Deploying to Porkbun
+## Deploying
 
-Porkbun serves plain files, so deploy the built site, not this source folder:
+GitHub Actions builds the site on every push and pull request
+(`.github/workflows/pages.yml`). Pushes to `main` are deployed to GitHub Pages, and the
+low-end.games domain (registered at Porkbun) points at GitHub Pages.
 
-```
-bundle exec jekyll build
-```
+One-time setup:
 
-then upload the contents of `_site/` to the web root via Porkbun's file manager or FTP.
-The site must be served from the domain root.
+1. **GitHub repo:** Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+2. **GitHub repo:** Settings → Pages → Custom domain: `low-end.games`, then tick
+   **Enforce HTTPS** once the certificate is ready (can take up to an hour after DNS works).
+3. **Porkbun DNS** for low-end.games: remove any existing parking/ALIAS/A/CNAME records
+   for the root and `www`, then add:
+
+   | Type  | Host  | Answer                  |
+   |-------|-------|-------------------------|
+   | A     | (blank) | 185.199.108.153       |
+   | A     | (blank) | 185.199.109.153       |
+   | A     | (blank) | 185.199.110.153       |
+   | A     | (blank) | 185.199.111.153       |
+   | AAAA  | (blank) | 2606:50c0:8000::153   |
+   | AAAA  | (blank) | 2606:50c0:8001::153   |
+   | AAAA  | (blank) | 2606:50c0:8002::153   |
+   | AAAA  | (blank) | 2606:50c0:8003::153   |
+   | CNAME | www   | billowper.github.io     |
+
+4. Optional but recommended: verify the domain under your GitHub account's
+   Settings → Pages, so nobody else can claim it for their Pages site.
