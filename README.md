@@ -1,46 +1,71 @@
 # low-end.games
 
-Static website for Low End Games: a studio landing page plus a presskit page per game.
-Plain HTML and CSS, no build step.
+Website for Low End Games: a studio landing page plus a presskit page per game.
+Built with [Jekyll](https://jekyllrb.com/) and Liquid templates.
 
 ```
-index.html              studio landing page
-sailytown/index.html    Sailytown presskit
-sailyboat/index.html    Sailyboat presskit
-assets/css/style.css    all styles (design tokens at the top, from the logo)
-assets/img/             logo, favicon, social preview image
+_config.yml            site title, URL, collection settings
+_data/studio.yml       studio text: tagline, about, contact emails, social links
+_games/                one file per game: presskit fields in front matter, description in the body
+  sailytown.md         -> /sailytown/
+  sailyboat.md         -> /sailyboat/
+_layouts/default.html  page shell (head, nav, footer)
+_layouts/game.html     presskit page template
+_includes/             head, nav, footer, and text.html (placeholder helper)
+index.html             landing page
+assets/                CSS and images
 ```
 
-## Editing
+## Editing content
 
-All the text is placeholder for now. Every spot to fill in is wrapped in `class="guess"`, which
-shows a dashed coral outline on the page, and the text itself is in `[square brackets]`.
-Search the HTML for `guess` to find them all. Once a piece of text is real, delete the
-`guess` class from it (or delete the `.guess` rule in `style.css` when you're done).
+Almost everything you'll edit is in `_data/studio.yml` and `_games/*.md`, not the HTML.
 
-Each game page has these sections, in order: factsheet, one-liner, description, features,
-history, trailer, screenshots, press assets, links, credits, quotes & awards, contact.
-Delete any section you don't need.
+- Any text value that starts with `[` is treated as a placeholder and gets a dashed coral
+  outline on the page. Replace it with real text and the outline goes away on its own.
+- Text values accept Markdown (`**bold**`, `[links](https://...)`).
+- In a game file, delete a list (or set it to `[]`) to hide that section: features, links,
+  credits, quotes.
+- Images: put them in `assets/img/<game>/` and set `key_art:` or add paths under `screenshots:`.
+- Trailer: set `trailer_youtube_id:` to the ID from the YouTube URL (the part after `watch?v=`).
+- Adding a game: copy `_games/sailytown.md` to a new file and set `title` and `order`.
+  It appears on the landing page, in the nav, and at `/<filename>/`.
 
-- Key art and screenshots: put images in `assets/img/sailytown/` or `assets/img/sailyboat/`
-  and replace the placeholder `<div class="art">` contents with an `<img>`. A comment next to
-  each placeholder shows the markup.
-- Trailer: paste a YouTube embed into the `.video` box on each game page.
-- Links in the socials list and the store button currently point to `#`.
+## Run locally
 
-## Preview locally
+Needs Ruby. Then:
 
 ```
-python3 -m http.server 8000
+bundle install
+bundle exec jekyll serve
 ```
 
-then open http://localhost:8000. Pages use root-relative paths (`/assets/...`), so open them
-through a server rather than double-clicking the files.
+and open http://localhost:4000. It rebuilds as you save (restart it after changing `_config.yml`).
 
-## Deploying to Porkbun
+## Deploying
 
-The site has to be served from the domain root. Either:
+GitHub Actions builds the site on every push and pull request
+(`.github/workflows/pages.yml`). Pushes to `main` are deployed to GitHub Pages, and the
+low-end.games domain (registered at Porkbun) points at GitHub Pages.
 
-1. Use Porkbun's static hosting with its GitHub connection, pointed at this repo's `main` branch
-   and the repo root, or
-2. Upload the whole folder (everything except `.git`) to the web root via Porkbun's file manager or FTP.
+One-time setup:
+
+1. **GitHub repo:** Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+2. **GitHub repo:** Settings → Pages → Custom domain: `low-end.games`, then tick
+   **Enforce HTTPS** once the certificate is ready (can take up to an hour after DNS works).
+3. **Porkbun DNS** for low-end.games: remove any existing parking/ALIAS/A/CNAME records
+   for the root and `www`, then add:
+
+   | Type  | Host  | Answer                  |
+   |-------|-------|-------------------------|
+   | A     | (blank) | 185.199.108.153       |
+   | A     | (blank) | 185.199.109.153       |
+   | A     | (blank) | 185.199.110.153       |
+   | A     | (blank) | 185.199.111.153       |
+   | AAAA  | (blank) | 2606:50c0:8000::153   |
+   | AAAA  | (blank) | 2606:50c0:8001::153   |
+   | AAAA  | (blank) | 2606:50c0:8002::153   |
+   | AAAA  | (blank) | 2606:50c0:8003::153   |
+   | CNAME | www   | billowper.github.io     |
+
+4. Optional but recommended: verify the domain under your GitHub account's
+   Settings → Pages, so nobody else can claim it for their Pages site.

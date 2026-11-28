@@ -1,0 +1,157 @@
+---
+layout: default
+---
+{%- comment -%}
+  Presskit page for one game. All content comes from the game's file in _games/.
+  Any section whose list is empty is hidden.
+{%- endcomment -%}
+{%- assign studio = site.data.studio -%}
+{%- assign g = page -%}
+{%- assign press_first = studio.press_email | slice: 0 -%}
+<main>
+
+  <header class="kit-hero">
+    <div class="wrap">
+      <div class="label">Press kit &middot; {% include text.html value=g.genre %}</div>
+      <hr class="rule">
+      <h1 class="title">{{ g.title }}</h1>
+      <p class="lead">{% include text.html value=g.pitch %}</p>
+      <div class="cta">
+        {%- if g.store_button %}
+        {%- assign sb_first = g.store_button.label | slice: 0 %}
+        <a class="btn{% if sb_first == '[' %} guess{% endif %}" href="{{ g.store_button.url | default: '#links' }}">{{ g.store_button.label }}</a>
+        {%- endif %}
+        <a class="btn ghost" href="#media">Screenshots &amp; logos</a>
+      </div>
+      <div class="art">
+        {%- if g.key_art %}<img src="{{ g.key_art | relative_url }}" alt="{{ g.title }} key art">{% else %}Key art 16:9{% endif -%}
+      </div>
+    </div>
+  </header>
+
+  <section class="kit-body">
+    <div class="wrap kit">
+
+      <aside class="factsheet" aria-label="Factsheet">
+        <div class="label">Factsheet</div>
+        <hr class="rule">
+        <dl>
+          <dt>Developer</dt><dd>{{ site.title }}</dd>
+          {%- for f in g.factsheet %}
+          <dt>{{ f.label }}</dt><dd>{% include text.html value=f.value %}</dd>
+          {%- endfor %}
+          <dt>Website</dt><dd><a href="{{ g.url | relative_url }}">{{ site.url | remove: "https://" | remove: "http://" }}/{{ g.slug }}</a></dd>
+          <dt>Press contact</dt><dd>{% if press_first == "[" %}<span class="guess">{{ studio.press_email }}</span>{% else %}<a href="mailto:{{ studio.press_email }}">{{ studio.press_email }}</a>{% endif %}</dd>
+        </dl>
+      </aside>
+
+      <div class="kit-main">
+        <div id="description">
+          <h2 class="title">Description</h2>
+          {%- assign body_first = content | strip | remove: "<p>" | slice: 0 %}
+          <div{% if body_first == "[" %} class="guess"{% endif %}>
+{{ content }}
+          </div>
+        </div>
+
+        {%- if g.features.size > 0 %}
+        <div id="features">
+          <h2 class="title">Features</h2>
+          <ul class="features">
+            {%- for f in g.features %}
+            <li>{% if f.title %}<strong>{% include text.html value=f.title %}</strong> {% endif %}{% include text.html value=f.text %}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+
+        {%- if g.history %}
+        <div id="history">
+          <h2 class="title">History</h2>
+          <p>{% include text.html value=g.history %}</p>
+        </div>
+        {%- endif %}
+
+        <div id="trailer">
+          <h2 class="title">Trailer</h2>
+          <div class="video">
+            {%- if g.trailer_youtube_id %}
+            <iframe src="https://www.youtube-nocookie.com/embed/{{ g.trailer_youtube_id }}" title="{{ g.title }} trailer" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            {%- else %}
+            <span class="label">Trailer coming soon</span>
+            {%- endif %}
+          </div>
+        </div>
+
+        <div id="media">
+          <h2 class="title">Screenshots</h2>
+          <div class="gallery">
+            {%- if g.screenshots.size > 0 %}
+            {%- for s in g.screenshots %}
+            <a href="{{ s | relative_url }}"><img src="{{ s | relative_url }}" alt="{{ g.title }} screenshot {{ forloop.index }}" loading="lazy"></a>
+            {%- endfor %}
+            {%- else %}
+            {%- for i in (1..4) %}
+            <div class="art">Screenshot {{ i }}</div>
+            {%- endfor %}
+            {%- endif %}
+          </div>
+        </div>
+
+        <div id="downloads">
+          <h2 class="title">Press assets</h2>
+          <div class="downloads">
+            <a class="download" href="{{ '/assets/img/low-end-games-logo.jpg' | relative_url }}" download><span class="label">Studio</span><strong>{{ site.title }} logo</strong></a>
+            {%- for d in g.downloads %}
+            <a class="download{% unless d.url %} guess{% endunless %}" href="{% if d.url %}{{ d.url | relative_url }}{% else %}#downloads{% endif %}"{% if d.url %} download{% endif %}><span class="label">{{ g.title }}</span><strong>{{ d.label }}</strong></a>
+            {%- endfor %}
+          </div>
+        </div>
+
+        {%- if g.links.size > 0 %}
+        <div id="links">
+          <h2 class="title">Links</h2>
+          <ul class="link-list">
+            {%- for l in g.links %}
+            <li><span class="label">{{ l.label }}</span>{% if l.url %}<a href="{{ l.url }}">{{ l.text | default: l.url }}</a>{% else %}<span class="guess">{{ l.text | default: "[URL]" }}</span>{% endif %}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+
+        {%- if g.credits.size > 0 %}
+        <div id="credits">
+          <h2 class="title">Credits</h2>
+          <ul class="features">
+            {%- for c in g.credits %}
+            <li>{% include text.html value=c %}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+
+        {%- if g.quotes.size > 0 %}
+        <div id="quotes">
+          <h2 class="title">Quotes &amp; awards</h2>
+          <ul class="features">
+            {%- for q in g.quotes %}
+            <li>{% include text.html value=q %}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+
+        <div id="contact">
+          <h2 class="title">Contact</h2>
+          <p>For press enquiries, review keys and interviews, email {% if press_first == "[" %}<span class="guess">{{ studio.press_email }}</span>{% else %}<a href="mailto:{{ studio.press_email }}">{{ studio.press_email }}</a>{% endif %}.</p>
+          {%- assign others = site.games | where_exp: "o", "o.url != page.url" | sort: "order" %}
+          {%- if others.size > 0 %}
+          <p style="color:var(--muted)">Also by {{ site.title }}: {% for o in others %}<a href="{{ o.url | relative_url }}">{{ o.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+          {%- endif %}
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>

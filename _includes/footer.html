@@ -1,0 +1,12 @@
+{%- assign games = site.games | sort: "order" -%}
+<footer>
+  <div class="wrap">
+    <span class="label">&copy; <span id="yr">{{ site.time | date: "%Y" }}</span> {{ site.title }}</span>
+    {%- if page.url == "/" %}
+    <span class="label">Be kind, rewind</span>
+    {%- else %}
+    <span class="label"><a href="{{ '/' | relative_url }}">Home</a>{% for g in games %} &middot; <a href="{{ g.url | relative_url }}">{{ g.title }}</a>{% endfor %}</span>
+    {%- endif %}
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
