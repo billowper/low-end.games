@@ -1,6 +1,6 @@
 # low-end.games
 
-Static website for Low-End Games: a studio landing page plus a presskit page per game.
+Static website for Low End Games: a studio landing page plus a presskit page per game.
 Plain HTML and CSS, no build step.
 
 ```
