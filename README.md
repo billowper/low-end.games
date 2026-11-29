@@ -9,6 +9,7 @@ _data/studio.yml       studio text: tagline, about, contact emails, social links
 _games/                one file per game: presskit fields in front matter, description in the body
   sailytown.md         -> /sailytown/
   sailyboat.md         -> /sailyboat/
+  throne.md            -> /throne/
 _layouts/default.html  page shell (head, nav, footer)
 _layouts/game.html     presskit page template
 _includes/             head, nav, footer, and text.html (placeholder helper)
