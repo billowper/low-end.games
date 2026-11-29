@@ -67,9 +67,7 @@ links:
     text: "[YouTube URL]"
 
 credits:
-  - "A game by Low End Games"
-  - "[Name], [role]"
-  - "Made with the Godot Engine"
+  - "Made with Godot"
 
 quotes:
   - "[Quote], [Publication]"

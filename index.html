@@ -22,7 +22,7 @@ layout: default
   <section id="games">
     <div class="wrap">
       <div class="section-head">
-        <div class="label">Now showing</div>
+        <!-- <div class="label">Now showing</div> -->
         <hr class="rule">
         <h2 class="title">Games</h2>
       </div>
@@ -33,7 +33,6 @@ layout: default
             {%- if g.key_art %}<img src="{{ g.key_art | relative_url }}" alt="{{ g.title }} key art">{% else %}Key art 16:9{% endif -%}
           </div>
           <div class="body">
-            <div class="label">Tape {{ forloop.index | prepend: "0" | slice: -2, 2 }}</div>
             <h3 class="title">{{ g.title }}</h3>
             <hr class="rule">
             <p>{% include text.html value=g.pitch %}</p>

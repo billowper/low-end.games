@@ -76,10 +76,7 @@ links:
     text: "[YouTube URL]"
 
 credits:
-  - "A game by Low End Games"
-  - "[Music credits]"
-  - "Sky: Godot Stylized Sky by OrdinaryCicada"
-  - "Made with the Godot Engine"
+  - "Made with Godot"
 
 quotes:
   - "[Quote], [Publication]"

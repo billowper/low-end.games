@@ -45,14 +45,12 @@ history: "[How Here Ye! came about]"
 
 # Paths to images, e.g. /assets/img/here-ye/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:
+  - "/assets/img/here-ye/here-ye_heir_and_heraldry.jpg"
+  - "/assets/img/here-ye/here-ye_3d_map_intro.jpg"
   - "/assets/img/here-ye/here-ye_court_petition_with_hand.jpg"
   - "/assets/img/here-ye/here-ye_court_matter_grazing_rights.jpg"
   - "/assets/img/here-ye/here-ye_your_deck.jpg"
-  - "/assets/img/here-ye/here-ye_3d_map_intro.jpg"
   - "/assets/img/here-ye/here-ye_map_autumn.jpg"
-  - "/assets/img/here-ye/here-ye_map_winter.jpg"
-  - "/assets/img/here-ye/here-ye_heir_and_heraldry.jpg"
-  - "/assets/img/here-ye/here-ye_card_art_grid.jpg"
 
 downloads:
   - label: "All screenshots (zip)"
@@ -70,13 +68,12 @@ links:
     text: "[YouTube URL]"
 
 credits:
-  - "A game by Low End Games"
-  - "[Name], [role]"
-  - "Made with the Godot Engine"
+  - "Made with Godot"
 
 quotes:
   - "[Quote], [Publication]"
   - "[Award or festival selection]"
+  
 ---
 Here Ye! is a rogue-lite kingdom card game. You rule a small realm day by day, answering petitioners with cards brought by the leaders who serve you.
 
