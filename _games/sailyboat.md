@@ -6,7 +6,7 @@
 title: Sailyboat
 order: 2                       # position on the landing page and in the nav
 genre: "cozy sailing adventure"
-pitch: "A cozy, low-peril sailing and exploration game set round a made-up Cornish archipelago."
+pitch: "Point and click nautical adventure"
 card_meta: "In development"   # small tag on the landing page card
 description: "Sailyboat by Low End Games. Press kit, factsheet, screenshots and contact."
 
@@ -27,19 +27,19 @@ factsheet:
   - label: Price
     value: "TBA"
 
-features:
-  - title: "Jobs that change the world"
-    text: "Do jobs for the locals and watch the islands change: deliver instruments and the band plays outside the harbourside pub, fetch a new bulb and the lighthouse shines at night."
-  - title: "Customise and upgrade your boat"
-    text: "New sails, a cabin, a winch for towing, nets and paint jobs from the boatyard."
-  - title: "Photograph wildlife"
-    text: "Gulls, fish and the odd humpback whale, plus salvage to find along the coast."
-  - title: "Low peril"
-    text: "Boat damage is purely cosmetic. No fail states and no time pressure."
-  - title: "Proper British atmosphere"
-    text: "Dynamic weather, harbour towns, steam trains, hot air balloons and folky music."
+# features:
+#   - title: "Jobs that change the world"
+#     text: "Do jobs for the locals and watch the islands change: deliver instruments and the band plays outside the harbourside pub, fetch a new bulb and the lighthouse shines at night."
+#   - title: "Customise and upgrade your boat"
+#     text: "New sails, a cabin, a winch for towing, nets and paint jobs from the boatyard."
+#   - title: "Photograph wildlife"
+#     text: "Gulls, fish and the odd humpback whale, plus salvage to find along the coast."
+#   - title: "Low peril"
+#     text: "Boat damage is purely cosmetic. No fail states and no time pressure."
+#   - title: "Proper British atmosphere"
+#     text: "Dynamic weather, harbour towns, steam trains, hot air balloons and folky music."
 
-history: "Sailyboat has been in development since early 2026 (once called Shiplands). Sailytown, our cozy island builder, grew out of it and is set in the same world."
+history: "Sailyboat has been in development since early 2026."
 
 # Paths to images, e.g. /assets/img/sailyboat/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:

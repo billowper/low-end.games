@@ -1,21 +1,21 @@
 ---
-# Presskit for Here Ye! (formerly THRONE). Lives at /here-ye/.
+# Presskit for Hear Ye! (formerly THRONE). Lives at /here-ye/.
 # Anything in [square brackets] shows with a dashed outline until you replace it.
 # Delete a list (or set it to []) to hide that section.
 
-title: "Here Ye!"
+title: "Hear Ye!"
 order: 3                       # position on the landing page and in the nav
 genre: "rogue-lite kingdom card game"
-pitch: "Every village you rule is a card in your hand. Every promise you break is a village you lose."
+pitch: "Keep your people happy and expand the realm."
 card_meta: "In development"   # small tag on the landing page card
-description: "Here Ye! by Low End Games. Press kit, factsheet, screenshots and contact."
+description: "Hear Ye! by Low End Games. Press kit, factsheet, screenshots and contact."
 
 key_art: "/assets/img/here-ye/here-ye_court_petition_with_hand.jpg"
 trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
 
 store_button:
-  label: "[Wishlist on Steam]"   # add the url once the store page is public
-  url:
+  label: "Wishlist on Steam"   # add the url once the store page is public
+  url: 
 
 factsheet:
   - label: Based in
@@ -41,7 +41,7 @@ features:
   - title: "Manuscript and tapestry art"
     text: "Flat colour, ink outlines and gold leaf, with a 3D map and little 3D scenes on every card that come alive when you hold them."
 
-history: "[How Here Ye! came about]"
+history: "[How Hear Ye! came about]"
 
 # Paths to images, e.g. /assets/img/here-ye/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:
@@ -73,8 +73,8 @@ credits:
 quotes:
   - "[Quote], [Publication]"
   - "[Award or festival selection]"
-  
+
 ---
-Here Ye! is a rogue-lite kingdom card game. You rule a small realm day by day, answering petitioners with cards brought by the leaders who serve you.
+Hear Ye! is a rogue-lite kingdom card game. You rule a small realm day by day, answering petitioners with cards brought by the leaders who serve you.
 
 By day you hold court: petitioners bring their problems, and every answer you give costs you something. By evening you turn to the map, spending what's left to found, win over or take villages and pick the leaders who will serve you next. Rule the whole land to win; lose your capital and the reign is over.
