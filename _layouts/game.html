@@ -73,6 +73,15 @@ layout: default
         {%- endif %}
 
         <div id="trailer">
+          {%- if g.trailers.size > 0 %}
+          <h2 class="title">Trailers</h2>
+          {%- for t in g.trailers %}
+          <h3 class="label video-title">{{ t.title }}</h3>
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/{{ t.youtube_id }}" title="{{ g.title }} {{ t.title | downcase }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          {%- endfor %}
+          {%- else %}
           <h2 class="title">Trailer</h2>
           <div class="video">
             {%- if g.trailer_youtube_id %}
@@ -81,6 +90,7 @@ layout: default
             <span class="label">Trailer coming soon</span>
             {%- endif %}
           </div>
+          {%- endif %}
         </div>
 
         <div id="media">
