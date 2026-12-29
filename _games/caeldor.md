@@ -1,4 +1,5 @@
 ---
+published: false               # hidden from the live site; delete this line to show it
 # Presskit for Caeldor. Lives at /Caeldor/.
 # Anything in [square brackets] shows with a dashed outline until you replace it.
 # Delete a list (or set it to []) to hide that section.
