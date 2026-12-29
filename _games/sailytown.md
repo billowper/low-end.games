@@ -32,20 +32,18 @@ factsheet:
     value: "TBA"
 
 features:
-  - title: "Sandbox Building"
-    text: "Create and customize your own island with a variety of tools and resources."
-  - title: "Cozy British Vibes"
-    text: "Cozy British coastal vibes, little boats, dogs, and charming seaside scenery."
-  - title: "Weather and Seasons"
-    text: "Experience dynamic weather and seasonal changes that affect your island's environment."
-  - title: "Send a Postcard"
-    text: "Share your creations with friends by sending them an image file they can drop into their game."
-  - title: "Watch It Come Alive"
-    text: "Villagers move into the houses you build and keep their own routines, and boats sail in and tie up at your piers."
-  - title: "Nothing Can Go Wrong"
-    text: "No money, no timers, no way to fail. Undo is always there."
+  - title: "Freeform Tools"
+    text: "Sculpt your island with a variety of flexible tools, creating the perfect landscape for your cozy village or town."
+  - title: "Seasons and Weather"
+    text: "As the seasons turn the island changes with too, with different weather, animal behaviours and activities for the villagers throughout the year."
+  - title: "Living Island"
+    text: "Watch as your island comes to life with villagers, boats, and wildlife interacting with the things you build. Place a pub and people will drink there after work."
+  - title: "Multiple Islands"
+    text: "Create multiple islands and freely add, remove and place them in the your archipelago. You can share them with friends and add theirs to your world too."
+  
 
-history: "Started as spin-off of Sailyboat, our point & clicking coastal adventure game. It shares Sailyboat's ocean, weather, day and night, boats and villagers, and puts that world on Steam ahead of Sailyboat's release."
+
+history: "Started as spin-off of Sailyboat, our point & clicking coastal adventure game. It shares most of Sailyboat's art and vibes."
 
 # Paths to images, e.g. /assets/img/sailytown/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:
@@ -79,8 +77,8 @@ links:
 credits:
   - "Made with Godot"
 
-quotes:
-  - "[Quote], [Publication]"
-  - "[Award or festival selection]"
+# quotes:
+#   - "[Quote], [Publication]"
+#   - "[Award or festival selection]"
 ---
 Sailytown is a cozy island-building sandbox. Shape your island, then place trees, rivers and lakes. Build houses, harbours and more. As you create, wildlife begins to roam, boats visit, and people develop daily routines. Watch your island spring to life!
