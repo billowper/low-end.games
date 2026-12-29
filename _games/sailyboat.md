@@ -43,13 +43,11 @@ history: "Sailyboat has been in development since early 2026. It started life as
 
 # Paths to images, e.g. /assets/img/sailyboat/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:
-  - "/assets/img/sailyboat/sailyboat_sailing_pink_dusk.jpg"
-  - "/assets/img/sailyboat/sailyboat_harbour_town_overview.jpg"
-  - "/assets/img/sailyboat/sailyboat_town_countryside_balloon.jpg"
-  - "/assets/img/sailyboat/sailyboat_balloon_over_island.jpg"
-  - "/assets/img/sailyboat/sailyboat_dialogue_stranger.jpg"
-  - "/assets/img/sailyboat/sailyboat_harbour_at_night.jpg"
-  - "/assets/img/sailyboat/sailyboat_storm_lighthouse.jpg"
+  - "/assets/img/sailyboat/sailyboat_screenshot_1792799439.jpg"
+  - "/assets/img/sailyboat/sailyboat_screenshot_1795538336.jpg"
+  - "/assets/img/sailyboat/sailyboat_screenshot_1793669225.jpg"
+  - "/assets/img/sailyboat/sailyboat_screenshot_1792025005.jpg"
+  - "/assets/img/sailyboat/sailyboat_screenshot_1793150836.jpg"
 
 
 downloads:
