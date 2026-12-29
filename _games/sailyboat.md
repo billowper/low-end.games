@@ -10,7 +10,7 @@ pitch: "Point and click nautical adventure"
 card_meta: "In development"   # small tag on the landing page card
 description: "Sailyboat by Low End Games. Press kit, factsheet, screenshots and contact."
 
-key_art: "/assets/img/sailyboat/sailyboat_leaving_harbour.jpg"
+key_art: "/assets/img/sailyboat/sailyboat_screenshot_1792799439.jpg"
 # trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
 
 # store_button:
