@@ -6,16 +6,20 @@
 title: Sailytown
 order: 1                       # position on the landing page and in the nav
 genre: "sandbox builder"
-pitch: "Cozy sandbox islandbuilder"
+pitch: "Sailytown is a cozy island-building sandbox."
 card_meta: "Steam · 2027"   # small tag on the landing page card
-description: "Sailytown by Low End Games. Press kit, factsheet, screenshots and contact."
+description: "Sailytown is a cozy island-building sandbox. Shape your island, then place trees, rivers and lakes. Build houses, harbours and more. As you create, wildlife begins to roam, boats visit, and people develop daily routines. Watch your island spring to life!"
 
 key_art: "/assets/img/sailytown/key-art.jpg"                        # e.g. /assets/img/sailytown/key-art.jpg
-trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
+trailers:                       # youtube_id is the bit after watch?v= in the YouTube URL
+  - title: "Main trailer"
+    youtube_id: "u4ojsf5wdl0"
+  - title: "Gameplay trailer"
+    youtube_id: "TczZXoHFjh8"
 
 store_button:
   label: "Steam"        # e.g. Wishlist on Steam
-  url:  "https://store.steampowered.com/app/5706950/Sailytown"                          # store URL
+  url:  "https://store.steampowered.com/app/5706950/Sailytown/"                          # store URL
 
 factsheet:
   - label: Based in
@@ -44,20 +48,14 @@ features:
 history: "Started as spin-off of Sailyboat, our point & clicking coastal adventure game. It shares Sailyboat's ocean, weather, day and night, boats and villagers, and puts that world on Steam ahead of Sailyboat's release."
 
 # Paths to images, e.g. /assets/img/sailytown/shot-1.jpg. Empty shows 4 placeholders.
-screenshots: [
-  "/assets/img/sailytown/screenshot_001.png",
-  "/assets/img/sailytown/screenshot_002.png",
-  "/assets/img/sailytown/screenshot_003.png",
-  "/assets/img/sailytown/screenshot_004.png",
-  "/assets/img/sailytown/sailytown_dusk_harbour_hero.jpg",
-  "/assets/img/sailytown/sailytown_villager_market.jpg",
-  "/assets/img/sailytown/sailytown_drag_out_houses.gif",
-  "/assets/img/sailytown/sailytown_weather_seasons.gif",
-  "/assets/img/sailytown/sailytown_storm_lightning.jpg",
-  "/assets/img/sailytown/sailytown_winter.jpg",
-  "/assets/img/sailytown/sailytown_village_aerial.jpg",
-  "/assets/img/sailytown/sailytown_build_finished_hud.jpg"
-]
+screenshots:
+  - "/assets/img/sailytown/photo_2026-12-25_15-31-24.jpg"
+  - "/assets/img/sailytown/photo_2026-12-23_12-52-25.jpg"
+  - "/assets/img/sailytown/photo_2026-12-25_15-29-17.jpg"
+  - "/assets/img/sailytown/photo_2026-12-01_18-59-50.jpg"
+  - "/assets/img/sailytown/photo_2026-11-25_17-09-42.jpg"
+  - "/assets/img/sailytown/photo_2026-12-25_15-20-16.jpg"
+
 downloads:
   - label: "Logo & key art (zip)"
     url: "/assets/press/sailytown-logo.zip"                         # e.g. /assets/press/sailytown-logo.zip
@@ -66,14 +64,17 @@ downloads:
 
 links:
   - label: Steam
-    url: "https://store.steampowered.com/app/5706950/Sailytown"
+    url: "https://store.steampowered.com/app/5706950/Sailytown/"
     text: "store.steampowered.com/app/5706950"
   - label: itch.io
     url: "https://lowendgames.itch.io/sailytown"
     text: "lowendgames.itch.io/sailytown"
-  - label: Trailer
-    url:
-    text: "[YouTube URL]"
+  - label: Main trailer
+    url: "https://www.youtube.com/watch?v=u4ojsf5wdl0"
+    text: "youtube.com/watch?v=u4ojsf5wdl0"
+  - label: Gameplay trailer
+    url: "https://youtu.be/TczZXoHFjh8"
+    text: "youtu.be/TczZXoHFjh8"
 
 credits:
   - "Made with Godot"
@@ -82,8 +83,4 @@ quotes:
   - "[Quote], [Publication]"
   - "[Award or festival selection]"
 ---
-Sailytown is a small, cozy island builder with nothing to win. Raise a little island out of the sea, paint it in, and drag out cottages, piers and a lighthouse. Then sit back while villagers move in, boats come and go and the weather rolls through.
-
-Draw a footprint and a house builds itself to fit, doors, windows, chimneys and all. Stretch it into a terrace, run harbour walls along the shore, lay a street up the hill and put a lighthouse on the point. Speed the day along and watch the lights come on at dusk.
-
-Sailytown sits on the same made-up stretch of Cornish coast as Sailyboat, our sailing adventure.
+Sailytown is a cozy island-building sandbox. Shape your island, then place trees, rivers and lakes. Build houses, harbours and more. As you create, wildlife begins to roam, boats visit, and people develop daily routines. Watch your island spring to life!
