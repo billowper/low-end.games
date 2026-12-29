@@ -43,7 +43,7 @@ features:
   
 
 
-history: "Started as spin-off of Sailyboat, our point & clicking coastal adventure game. It shares most of Sailyboat's art and vibes."
+history: "Started as spin-off of [Sailyboat](../sailyboat), our point & clicking coastal adventure game. It shares most of Sailyboat's art and vibes."
 
 # Paths to images, e.g. /assets/img/sailytown/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:

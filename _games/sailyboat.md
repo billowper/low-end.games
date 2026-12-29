@@ -11,11 +11,11 @@ card_meta: "In development"   # small tag on the landing page card
 description: "Sailyboat by Low End Games. Press kit, factsheet, screenshots and contact."
 
 key_art: "/assets/img/sailyboat/sailyboat_leaving_harbour.jpg"
-trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
+# trailer_youtube_id:              # the bit after watch?v= in the YouTube URL
 
-store_button:
-  label: "[Wishlist on Steam]"   # add the url once the store page is public
-  url:
+# store_button:
+#   label: "[Wishlist on Steam]"   # add the url once the store page is public
+#   url:
 
 factsheet:
   - label: Based in
@@ -39,7 +39,7 @@ factsheet:
 #   - title: "Proper British atmosphere"
 #     text: "Dynamic weather, harbour towns, steam trains, hot air balloons and folky music."
 
-history: "Sailyboat has been in development since early 2026."
+history: "Sailyboat has been in development since early 2026. It started life as a minigame in [PVKK](https://store.steampowered.com/app/2956040/PVKK_Planetenverteidigungskanonenkommandant/)."
 
 # Paths to images, e.g. /assets/img/sailyboat/shot-1.jpg. Empty shows 4 placeholders.
 screenshots:
@@ -58,23 +58,23 @@ downloads:
   - label: "All screenshots (zip)"
     url: "/assets/press/sailyboat-screenshots.zip"
 
-links:
-  - label: Steam
-    url:
-    text: "[Steam store URL]"
-  - label: Trailer
-    url:
-    text: "[YouTube URL]"
+# links:
+#   - label: Steam
+#     url:
+#     text: "[Steam store URL]"
+#   - label: Trailer
+#     url:
+#     text: "[YouTube URL]"
 
 credits:
   - "Made with Godot"
 
-quotes:
-  - "[Quote], [Publication]"
-  - "[Award or festival selection]"
+# quotes:
+#   - "[Quote], [Publication]"
+#   - "[Award or festival selection]"
 ---
-Sailyboat is a cozy, low-peril sailing, exploration and narrative game set round a small, made-up Cornish archipelago.
+Sailyboat is a point and click nautical narrative adventure set in wistful Cornish-coded archipelago.
 
-You leave the big city to help your uncle run his business, but when you arrive he's gone missing after a huge storm. Patch up his boat, sail out to ask around, and help the islanders get their power and supplies back. Every job you do for the locals visibly changes the islands.
+You've left the big city to help your uncle run his business, but when you arrive he's gone missing after a storm. Patch up his boat, sail out to ask around, and help the islanders get their power and supplies back. Every job you do for the locals visibly changes the islands.
 
-Dock somewhere, talk to the locals, take on a job, and watch something in the world change before you sail on somewhere new. Along the way you upgrade your boat, photograph wildlife and look for your missing uncle.
+Moore up somewhere, talk to the locals, take on a job, and watch something in the world change before you sail on somewhere new. Along the way you upgrade your boat, photograph wildlife and presumably find your missing uncle.
